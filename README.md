@@ -1,217 +1,110 @@
-<div align="center">
+<!-- ========== HERO ========== -->
 
-<!-- ===================== HEADER ===================== -->
+<p align="center">
+<a href="https://ashishweb10.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/hero-m.svg" /><img src="assets/hero.svg" width="830" alt="Ashish Kumar Deb Nath, web developer and WordPress specialist in Dhaka, Bangladesh. Premium WordPress, Elementor, WooCommerce, Shopify and Next.js websites, built to perform. Available for new projects." /></picture></a>
+</p>
 
-<a href="https://ashishweb.com/">
-  <img src="https://images.weserv.nl/?url=github.com/ashishdn.png&w=200&h=200&fit=cover&mask=circle&maxage=7d" width="170" alt="Ashish Kumar Debnath" />
-</a>
+<p align="center">
+<a href="https://ashishweb10.vercel.app/"><img src="assets/btn-portfolio.svg" width="150" alt="Portfolio" /></a>
+<a href="mailto:dnashish.dev@gmail.com"><img src="assets/btn-email.svg" width="150" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/debashish10/"><img src="assets/btn-linkedin.svg" width="150" alt="LinkedIn" /></a>
+<a href="https://wa.me/8801316692616"><img src="assets/btn-whatsapp.svg" width="150" alt="WhatsApp" /></a>
+</p>
 
-<h1 align="center">Ashish Kumar Debnath</h1>
+<p align="center">
+<a href="https://ashishweb10.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/stats-m.svg" /><img src="assets/stats.svg" width="830" alt="3+ years of experience, 80+ projects delivered, 99% client satisfaction, 15+ countries served" /></picture></a>
+</p>
 
-<h3 align="center">💻 Web Developer &nbsp;|&nbsp; WordPress &amp; Elementor Specialist &nbsp;|&nbsp; Shopify Developer</h3>
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#tech-stack"><picture><source media="(max-width: 767px)" srcset="assets/ticker-m.svg" /><img src="assets/ticker.svg" width="830" alt="WordPress, Elementor Pro, WooCommerce, Shopify, React, Next.js, Tailwind CSS, PHP, Node.js, Figma and AI automation" /></picture></a>
+</p>
 
-<a href="https://ashishweb.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=50&lines=%F0%9F%91%8B+Hi%2C+I'm+Ashish+Kumar+Debnath;%F0%9F%92%BB+WordPress+%26+Elementor+Specialist;%F0%9F%9B%8D%EF%B8%8F+Shopify+%26+WooCommerce+Developer;%F0%9F%9A%80+80%2B+Live+Projects+for+Global+Clients;%F0%9F%8E%A8+Pixel-Perfect+%E2%80%A2+Responsive+%E2%80%A2+Fast" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=6D28D9&center=true&vCenter=true&width=760&height=50&lines=%F0%9F%91%8B+Hi%2C+I'm+Ashish+Kumar+Debnath;%F0%9F%92%BB+WordPress+%26+Elementor+Specialist;%F0%9F%9B%8D%EF%B8%8F+Shopify+%26+WooCommerce+Developer;%F0%9F%9A%80+80%2B+Live+Projects+for+Global+Clients;%F0%9F%8E%A8+Pixel-Perfect+%E2%80%A2+Responsive+%E2%80%A2+Fast" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=6D28D9&center=true&vCenter=true&width=760&height=50&lines=%F0%9F%91%8B+Hi%2C+I'm+Ashish+Kumar+Debnath;%F0%9F%92%BB+WordPress+%26+Elementor+Specialist;%F0%9F%9B%8D%EF%B8%8F+Shopify+%26+WooCommerce+Developer;%F0%9F%9A%80+80%2B+Live+Projects+for+Global+Clients;%F0%9F%8E%A8+Pixel-Perfect+%E2%80%A2+Responsive+%E2%80%A2+Fast" alt="Typing animation" />
-  </picture>
-</a>
+<!-- ========== 01 ABOUT ========== -->
 
-<br/><br/>
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#about"><picture><source media="(max-width: 767px)" srcset="assets/head-about-m.svg" /><img src="assets/head-about.svg" width="830" alt="01 About: Behind the code. I am a web developer specializing in WordPress, Elementor Pro, WooCommerce and modern frontend technologies. I build custom WordPress themes, advanced Elementor layouts, dynamic WooCommerce and Shopify stores, and React and Next.js builds. I also help businesses add practical AI features such as chatbots, automated workflows and API-connected tools." /></picture></a>
+</p>
 
-<a href="https://ashishweb.com/"><img src="https://img.shields.io/badge/Portfolio-ashishweb.com-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1F2937" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/debashish10/"><img src="https://img.shields.io/badge/LinkedIn-debashish10-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F2937" alt="LinkedIn"/></a>
-<a href="https://github.com/ashishdn"><img src="https://img.shields.io/github/followers/ashishdn?style=for-the-badge&logo=github&logoColor=white&labelColor=1F2937&color=0891B2" alt="GitHub followers"/></a>
-<img src="https://komarev.com/ghpvc/?username=ashishdn&label=Profile+Views&color=DB2777&style=for-the-badge&labelColor=1F2937" alt="Profile views"/>
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#about"><img src="assets/about-code.svg" width="412" alt="Custom code meets visual precision: semantic code and responsive design, combined with Elementor, JetEngine and WooCommerce so every site stays easy to manage." /></a>
+<a href="https://ashishweb10.vercel.app/#about"><img src="assets/about-speed.svg" width="412" alt="Performance from the start: lightweight builds, asset optimization, caching and technical SEO foundations for a fast user experience." /></a>
+<a href="https://ashishweb10.vercel.app/#about"><img src="assets/about-secure.svg" width="412" alt="Secure and reliable: WordPress hardening, secure integrations, backups, updates and ongoing maintenance suited to each project." /></a>
+<a href="https://ashishweb10.vercel.app/#about"><img src="assets/about-ai.svg" width="412" alt="Smarter integrations: websites connected to APIs, business tools and AI services that remove repetitive work." /></a>
+</p>
 
-<br/><br/>
+<!-- ========== 02 TOOLKIT ========== -->
 
-<!-- ===================== INTRO ===================== -->
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#tech-stack"><picture><source media="(max-width: 767px)" srcset="assets/head-toolkit-m.svg" /><img src="assets/head-toolkit.svg" width="830" alt="02 Toolkit: What I build with." /></picture></a>
+</p>
 
-### ✨ Turning ideas and designs into pixel-perfect, fast and user-friendly websites ✨
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#tech-stack"><picture><source media="(max-width: 767px)" srcset="assets/toolkit-m.svg" /><img src="assets/toolkit.svg" width="830" alt="WordPress: WordPress, Elementor Pro, WooCommerce, JetEngine, ACF, WPForms, Yoast SEO, WP Rocket. Builders and e-commerce: Shopify, Liquid, Webflow, Framer, Wix, Squarespace, Stripe, PayPal. Frontend: HTML5, CSS3, JavaScript, React, Next.js, Tailwind CSS, jQuery, Bootstrap. Backend and data: PHP, Node.js, MongoDB, MySQL, REST APIs, Webhooks. Hosting, speed and SEO: Cloudflare, Vercel, Hostinger, cPanel, Cloudinary, PageSpeed Insights, Search Console, Google Analytics, Tag Manager. AI and automation: Claude, Gemini, Zapier, Make, n8n. Design and workflow: Figma, Git, GitHub, Postman, npm. Currently deepening: WordPress plugin development, Advanced PHP, Node.js APIs, AI workflow automation." /></picture></a>
+</p>
 
-I'm a passionate **Web Developer** with **3+ years of professional experience**,<br/>
-building modern, responsive, high-performing websites and eCommerce solutions.
+<!-- ========== 03 SERVICES ========== -->
 
-I've delivered **80+ live projects** for international clients, focusing on<br/>
-**WordPress, Elementor, Crocoblock / JetEngine, WooCommerce, Shopify and custom web development**.
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#services"><picture><source media="(max-width: 767px)" srcset="assets/head-services-m.svg" /><img src="assets/head-services.svg" width="830" alt="03 Services: What I can build for you." /></picture></a>
+</p>
 
-<!-- ===================== AT A GLANCE ===================== -->
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-wordpress.svg" width="412" alt="Custom WordPress development: custom themes and templates, post types and taxonomies, ACF, and third-party API or AI-service integrations." /></a>
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-elementor.svg" width="412" alt="Elementor and Elementor Pro: pixel-perfect builds with dynamic templates, JetEngine listings, custom CSS and fully responsive layouts." /></a>
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-stores.svg" width="412" alt="WooCommerce and Shopify stores: custom product, shop and checkout layouts, plus payment and shipping integrations." /></a>
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-figma.svg" width="412" alt="Figma design to WordPress: Figma, XD and Sketch designs rebuilt as responsive WordPress and Elementor websites." /></a>
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-nextjs.svg" width="412" alt="React and Next.js web apps: single-page apps, dashboards and client portals with REST APIs, integrations and cloud deployment." /></a>
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-redesign.svg" width="412" alt="Website redesign: outdated sites modernized with clearer user journeys and mobile-first layouts, while keeping content and SEO foundations." /></a>
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-speed.svg" width="412" alt="Speed and Core Web Vitals: performance reviews, caching, image and asset optimization, and database cleanup." /></a>
+<a href="https://ashishweb10.vercel.app/#services"><img src="assets/service-security.svg" width="412" alt="Security and maintenance: WordPress hardening, firewall and backups, regular updates, uptime monitoring and ongoing support." /></a>
+</p>
 
-## 📊 At a Glance
+<!-- ========== 04 SELECTED WORK ========== -->
 
-<img src="https://img.shields.io/badge/Experience-3%2B%20Years-7C3AED?style=for-the-badge&labelColor=1F2937" alt="3+ years experience" />
-<img src="https://img.shields.io/badge/Live%20Projects-80%2B-2563EB?style=for-the-badge&labelColor=1F2937" alt="80+ live projects" />
-<img src="https://img.shields.io/badge/Clients-International-0891B2?style=for-the-badge&labelColor=1F2937" alt="International clients" />
-<img src="https://img.shields.io/badge/Focus-Pixel--Perfect%20%26%20Fast-DB2777?style=for-the-badge&labelColor=1F2937" alt="Pixel-perfect and fast" />
+<p align="center">
+<a href="https://ashishweb10.vercel.app/projects"><picture><source media="(max-width: 767px)" srcset="assets/head-work-m.svg" /><img src="assets/head-work.svg" width="830" alt="04 Selected work: Live client projects." /></picture></a>
+</p>
 
-<!-- ===================== ABOUT ===================== -->
+<p align="center">
+<a href="https://pinenutstrading.com/"><img src="assets/work-pine-nuts.svg" width="412" alt="Pine Nuts Trading: bilingual website for a premium nuts and dry-fruits trader in Doha, Qatar. Next.js, React, Tailwind CSS." /></a>
+<a href="https://www.lumbermensco.com/"><img src="assets/work-lumbermens.svg" width="412" alt="Lumbermens: forestry and logging equipment marketplace for the USA and Canada. WordPress, Elementor, WPForms." /></a>
+<a href="https://kuulclub.com/"><img src="assets/work-kuul.svg" width="412" alt="Kuul Club: recovery and wellness studio in Utah with memberships and session booking. WordPress, Elementor Pro." /></a>
+<a href="https://prayzedirect.co.uk/"><img src="assets/work-prayze.svg" width="412" alt="Prayze Direct: UK online store for handmade leather handbags and accessories. Shopify, custom forms." /></a>
+<a href="https://askforindiebeer.com.au/"><img src="assets/work-indie-beer.svg" width="412" alt="Ask for Indie Beer: Australian independent brewery directory with 345+ listings. WordPress, custom theme." /></a>
+<a href="https://flyawayinternational.com/"><img src="assets/work-flyaway.svg" width="412" alt="Fly Away International: travel agency website with holiday packages and booking assistance. WordPress, Elementor Pro, JetEngine." /></a>
+<a href="https://sonatonimarriagemedia.com/"><img src="assets/work-sonatoni.svg" width="412" alt="Sonatoni Marriage Media: matrimony platform with verified biodata profiles. WordPress, Kadence, ACF, custom plugin." /></a>
+<a href="https://72northcapital.com/"><img src="assets/work-72north.svg" width="412" alt="72 North Capital: business-acquisition firm website in Arizona, USA. Next.js." /></a>
+</p>
 
-## 🚀 About Me
+<p align="center">
+<a href="https://ashishweb10.vercel.app/projects"><img src="assets/btn-projects.svg" width="206" alt="See all projects" /></a>
+</p>
 
-<table align="center" width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-💼 <b>3+ years</b> of professional experience<br/>
-🚀 <b>80+</b> live projects delivered<br/>
-🌍 Worked with <b>international clients</b><br/>
-🎯 Specialized in <b>WordPress &amp; Elementor</b><br/>
-⚡ Dynamic WordPress with <b>JetEngine</b>
-</td>
-<td width="50%" align="center" valign="top">
-🛒 <b>WooCommerce &amp; Shopify</b> development<br/>
-🎨 <b>Figma → WordPress / Shopify</b><br/>
-🔧 Customization, bug fixing &amp; optimization<br/>
-📱 Responsive &amp; pixel-perfect focus<br/>
-🌱 Learning <b>React, Next.js &amp; backend</b>
-</td>
-</tr>
-</table>
+<!-- ========== 05 EXPERIENCE ========== -->
 
-<!-- ===================== TECH STACK ===================== -->
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#experience"><picture><source media="(max-width: 767px)" srcset="assets/head-experience-m.svg" /><img src="assets/head-experience.svg" width="830" alt="05 Experience: Where I've been building." /></picture></a>
+</p>
 
-## 🛠️ Tech Stack
+<p align="center">
+<a href="https://ashishweb10.vercel.app/#experience"><picture><source media="(max-width: 767px)" srcset="assets/experience-m.svg" /><img src="assets/experience.svg" width="830" alt="Senior Web Developer and WordPress Specialist at Exprovia, Rajshahi, Bangladesh, 2024 to present. Leads end-to-end web development for clients in the US, UK, Canada, Australia and Europe. Delivered 80+ projects with a 99% client satisfaction rating. Converts Figma and XD designs into Elementor Pro and WordPress themes. Maintains an average 95+ Google PageSpeed score." /></picture></a>
+</p>
 
-**🎨 Frontend**
+<!-- ========== 06 CONTACT ========== -->
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,figma&perline=7" alt="Frontend" />
+<p align="center">
+<a href="mailto:dnashish.dev@gmail.com"><picture><source media="(max-width: 767px)" srcset="assets/contact-m.svg" /><img src="assets/contact.svg" width="830" alt="06 Contact: Have a project in mind? Let's talk. Building the web, one pixel at a time." /></picture></a>
+</p>
 
-**🌐 WordPress & CMS**
+<p align="center">
+<a href="mailto:dnashish.dev@gmail.com"><img src="assets/btn-email.svg" width="150" alt="Email" /></a>
+<a href="https://wa.me/8801316692616"><img src="assets/btn-whatsapp.svg" width="150" alt="WhatsApp" /></a>
+<a href="https://www.linkedin.com/in/debashish10/"><img src="assets/btn-linkedin.svg" width="150" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/ashishdn10/"><img src="assets/btn-instagram.svg" width="150" alt="Instagram" /></a>
+</p>
 
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-<img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" />
-<img src="https://img.shields.io/badge/WooCommerce-7F54B3?style=for-the-badge&logo=woocommerce&logoColor=white" />
-<img src="https://img.shields.io/badge/Shopify-5E8E3E?style=for-the-badge&logo=shopify&logoColor=white" />
-<img src="https://img.shields.io/badge/Crocoblock-E11D48?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/JetEngine-1E293B?style=for-the-badge&logoColor=white" />
-
-**⚙️ Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=php,nodejs,express,mongodb,firebase,git,github&perline=7" alt="Backend" />
-
-### 🌐 WordPress Expertise
-
-<img src="https://img.shields.io/badge/Elementor%20%26%20Pro-92003B?style=flat-square" />
-<img src="https://img.shields.io/badge/Crocoblock%20%2F%20JetEngine-E11D48?style=flat-square" />
-<img src="https://img.shields.io/badge/Custom%20Post%20Types-21759B?style=flat-square" />
-<img src="https://img.shields.io/badge/Custom%20Taxonomies-21759B?style=flat-square" />
-<img src="https://img.shields.io/badge/Dynamic%20Listings-21759B?style=flat-square" />
-<img src="https://img.shields.io/badge/Dynamic%20Content-21759B?style=flat-square" />
-<img src="https://img.shields.io/badge/JetFormBuilder-E11D48?style=flat-square" />
-<img src="https://img.shields.io/badge/JetWooBuilder-E11D48?style=flat-square" />
-<img src="https://img.shields.io/badge/Custom%20Templates-21759B?style=flat-square" />
-<img src="https://img.shields.io/badge/WooCommerce%20Customization-7F54B3?style=flat-square" />
-<img src="https://img.shields.io/badge/Theme%20%26%20Plugin%20Customization-21759B?style=flat-square" />
-<img src="https://img.shields.io/badge/Bug%20Fixing-DC2626?style=flat-square" />
-<img src="https://img.shields.io/badge/Performance%20Optimization-16A34A?style=flat-square" />
-
-### 🛍️ Shopify Expertise
-
-<img src="https://img.shields.io/badge/Theme%20Customization-5E8E3E?style=flat-square" />
-<img src="https://img.shields.io/badge/Liquid-5E8E3E?style=flat-square" />
-<img src="https://img.shields.io/badge/Custom%20Sections-5E8E3E?style=flat-square" />
-<img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-E34F26?style=flat-square" />
-<img src="https://img.shields.io/badge/Figma%20to%20Shopify-C2410C?style=flat-square" />
-<img src="https://img.shields.io/badge/Store%20Customization-5E8E3E?style=flat-square" />
-<img src="https://img.shields.io/badge/Product%20%26%20Collection%20Setup-5E8E3E?style=flat-square" />
-<img src="https://img.shields.io/badge/App%20Integration-5E8E3E?style=flat-square" />
-<img src="https://img.shields.io/badge/Bug%20Fixing%20%26%20Optimization-DC2626?style=flat-square" />
-
-<!-- ===================== SERVICES ===================== -->
-
-## 💼 Services I Provide
-
-<table align="center" width="100%">
-<tr>
-<td width="33%" valign="top" align="center">
-<h3>🌐 WordPress</h3>
-<sub>Business websites, landing pages, dynamic websites, custom layouts and advanced WordPress solutions.</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>🎨 Elementor</h3>
-<sub>Elementor &amp; Pro development with custom layouts, responsive designs, dynamic templates and reusable components.</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>⚡ Dynamic WP</h3>
-<sub>JetEngine, Custom Post Types, Taxonomies, Dynamic Listings, Forms and custom templates.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
-<h3>🛒 WooCommerce</h3>
-<sub>Custom stores, product pages, shop layouts, checkout experiences and product customization.</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>🛍️ Shopify</h3>
-<sub>Responsive storefronts, theme customization, custom sections, Liquid and third-party integrations.</sub>
-</td>
-<td width="33%" valign="top" align="center">
-<h3>🎯 Redesign</h3>
-<sub>Modernizing websites while keeping content, SEO structure, functionality and brand identity.</sub>
-</td>
-</tr>
-<tr>
-<td colspan="3" align="center">
-<h3>🔧 Bug Fixing &amp; Optimization</h3>
-<sub>WordPress troubleshooting, responsive issues, plugin conflicts, performance optimization and maintenance.</sub>
-</td>
-</tr>
-</table>
-
-<!-- ===================== FEATURED WORK ===================== -->
-
-## 📌 Featured Work
-
-<a href="https://ashishweb.com/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-ashishweb.com-7C3AED?style=for-the-badge&labelColor=1F2937" /></a>
-<a href="https://github.com/ashishdn"><img src="https://img.shields.io/badge/%F0%9F%92%BB%20GitHub-ashishdn-0891B2?style=for-the-badge&labelColor=1F2937" /></a>
-<a href="https://www.linkedin.com/in/debashish10/"><img src="https://img.shields.io/badge/%F0%9F%92%BC%20LinkedIn-debashish10-0A66C2?style=for-the-badge&labelColor=1F2937" /></a>
-
-<!-- ===================== CONTRIBUTIONS ===================== -->
-
-## 📈 My Contributions
-
-<img src="https://ghchart.rshah.org/7C3AED/ashishdn" width="100%" alt="GitHub contribution chart" />
-
-<!-- ===================== LEARNING ===================== -->
-
-## 🌱 Currently Learning
-
-<img src="https://img.shields.io/badge/React.js-0EA5E9?style=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-15803D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-475569?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-16A34A?style=for-the-badge&logo=mongodb&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/WordPress%20Plugin%20Development-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-<img src="https://img.shields.io/badge/Advanced%20PHP-6D28D9?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Advanced%20JavaScript-CA8A04?style=for-the-badge&logo=javascript&logoColor=white" />
-
-<!-- ===================== CONTACT ===================== -->
-
-## 🤝 Let's Build Something Great Together
-
-<a href="https://ashishweb.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C4B5FD&center=true&vCenter=true&width=600&lines=Have+a+project+in+mind%3F;Let's+turn+your+idea+into+a+premium+website+%F0%9F%9A%80" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6D28D9&center=true&vCenter=true&width=600&lines=Have+a+project+in+mind%3F;Let's+turn+your+idea+into+a+premium+website+%F0%9F%9A%80" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6D28D9&center=true&vCenter=true&width=600&lines=Have+a+project+in+mind%3F;Let's+turn+your+idea+into+a+premium+website+%F0%9F%9A%80" alt="Have a project in mind?" />
-  </picture>
-</a>
-
-<br/>
-
-<a href="https://ashishweb.com/"><img src="https://img.shields.io/badge/Hire%20Me-Visit%20Portfolio-7C3AED?style=for-the-badge&logo=rocket&logoColor=white&labelColor=1F2937" /></a>
-<a href="https://www.linkedin.com/in/debashish10/"><img src="https://img.shields.io/badge/Message%20Me-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F2937" /></a>
-
-<br/><br/>
-
-<!-- ===================== FOOTER ===================== -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=C4B5FD&center=true&vCenter=true&width=600&lines=Thanks+for+visiting%21+%F0%9F%92%9C;Let's+build+something+great+together+%F0%9F%9A%80" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=6D28D9&center=true&vCenter=true&width=600&lines=Thanks+for+visiting%21+%F0%9F%92%9C;Let's+build+something+great+together+%F0%9F%9A%80" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=6D28D9&center=true&vCenter=true&width=600&lines=Thanks+for+visiting%21+%F0%9F%92%9C;Let's+build+something+great+together+%F0%9F%9A%80" alt="Thanks for visiting" />
-</picture>
-
-</div>
+<p align="center">
+<a href="mailto:dnashish.dev@gmail.com">dnashish.dev@gmail.com</a> &nbsp;·&nbsp; <a href="https://wa.me/8801316692616">+880&nbsp;1316&#8209;692616</a> &nbsp;·&nbsp; <a href="https://ashishweb10.vercel.app/">Portfolio</a>
+<br />
+<sub>Based in Dhaka, Bangladesh. Working with US, UK, EU and AU time zones.</sub>
+</p>
